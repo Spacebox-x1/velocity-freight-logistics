@@ -1,0 +1,66 @@
+---
+globs: *.css,*.js,*.jsx
+---
+
+# Styling and UI Guidelines
+
+## Tailwind CSS Usage
+- Use utility classes for styling
+- Follow mobile-first responsive design
+- Use custom component classes from [src/index.css](mdc:src/index.css)
+- Leverage custom animations defined in [tailwind.config.js](mdc:tailwind.config.js)
+
+## Custom Component Classes
+Use these predefined classes for consistency:
+- `.btn-primary` - Primary button styling with gradient
+- `.btn-secondary` - Secondary button with glass effect
+- `.section-padding` - Standard section padding (py-20)
+- `.container-custom` - Standard container with responsive padding
+
+## Color Palette
+- **Primary Blue**: `text-blue-900`, `bg-blue-900`
+- **Orange Accent**: `text-orange-500`, `bg-orange-500`
+- **Teal Accent**: `text-teal-400`, `bg-teal-400`
+- **Gradients**: Use `bg-gradient-to-r` for smooth color transitions
+
+## Animation Classes
+- `.animate-bounce-slow` - Slow bounce animation
+- `.animate-float` - Floating animation
+- `.animate-drift` - Drifting movement
+- `.animate-move-right` - Rightward movement
+- `.animate-pulse-delayed` - Delayed pulse effect
+
+## Responsive Breakpoints
+- `sm:` - 640px and up
+- `md:` - 768px and up
+- `lg:` - 1024px and up
+- `xl:` - 1280px and up
+
+## Layout Patterns
+- Use `grid` for card layouts
+- Use `flex` for button groups and navigation
+- Use `space-y-*` for vertical spacing
+- Use `gap-*` for grid and flex gaps
+
+## Typography
+- Use `text-4xl` for main headings
+- Use `text-2xl` for section headings
+- Use `text-lg` for body text
+- Use `font-bold` for emphasis
+- Use `tracking-tight` for large headings
+
+## Interactive States
+- Use `hover:` prefix for hover effects
+- Use `focus:` prefix for focus states
+- Use `transition-*` for smooth animations
+- Use `transform hover:scale-*` for scale effects
+
+## Glass Effects
+- Use `backdrop-blur-sm` for glass morphism
+- Use `bg-white/10` for semi-transparent backgrounds
+- Use `border border-white/10` for subtle borders
+
+## Shadow Effects
+- Use `shadow-lg` for cards
+- Use `shadow-xl` for elevated elements
+- Use `hover:shadow-2xl` for interactive elements

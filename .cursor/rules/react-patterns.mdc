@@ -1,0 +1,46 @@
+---
+globs: *.js,*.jsx
+---
+
+# React Development Patterns
+
+## Component Structure
+- Use functional components with hooks
+- Export components as default exports
+- Import React at the top of each component file
+- Use descriptive component names in PascalCase
+
+## State Management
+- Use `useState` for local component state
+- Use `useEffect` for side effects and cleanup
+- Pass state and handlers as props when needed
+- Keep state as close to where it's used as possible
+
+## Props and Event Handling
+- Use descriptive prop names
+- Handle events with arrow functions or named functions
+- Use `onClick` for button clicks, `onChange` for form inputs
+- Always prevent default behavior when needed (`e.preventDefault()`)
+
+## Three.js Integration
+- Always clean up Three.js resources in `useEffect` cleanup
+- Use refs to store Three.js objects (scene, renderer, camera)
+- Handle window resize events for responsive 3D scenes
+- Cancel animation frames in cleanup to prevent memory leaks
+
+## Styling Guidelines
+- Use Tailwind CSS classes for styling
+- Use custom CSS classes defined in [src/index.css](mdc:src/index.css) when needed
+- Follow mobile-first responsive design principles
+- Use semantic class names for custom components
+
+## Component Communication
+- Use callback functions passed as props for parent-child communication
+- Use `scrollToSection` helper from [src/utils/helpers.js](mdc:src/utils/helpers.js) for navigation
+- Import constants from [src/utils/constants.js](mdc:src/utils/constants.js) for static data
+
+## Performance Considerations
+- Use `useCallback` for expensive functions passed as props
+- Use `useMemo` for expensive calculations
+- Implement proper cleanup in `useEffect` hooks
+- Avoid creating objects/functions in render methods

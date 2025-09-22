@@ -1,0 +1,79 @@
+---
+globs: src/components/*.js
+---
+
+# Component Development Patterns
+
+## Component Structure
+Follow this consistent structure for all components:
+
+```javascript
+import React, { useState, useEffect } from 'react';
+// Other imports
+
+function ComponentName() {
+  // State declarations
+  // Effect hooks
+  // Event handlers
+  // Render logic
+}
+
+export default ComponentName;
+```
+
+## Navigation Components
+- Use `scrollToSection` helper from [src/utils/helpers.js](mdc:src/utils/helpers.js)
+- Implement mobile menu state with `useState`
+- Use semantic button elements for navigation
+- Handle both desktop and mobile layouts
+
+## Form Components
+- Use controlled components with `useState`
+- Implement proper form validation
+- Use `onChange` handlers for input updates
+- Prevent default form submission behavior
+- Show loading states during form submission
+
+## 3D Scene Components
+- Always use `useRef` for Three.js objects
+- Implement proper cleanup in `useEffect`
+- Handle window resize events
+- Use animation type props for different scenes
+- Store animation IDs for cleanup
+
+## Data Display Components
+- Use arrays from [src/utils/constants.js](mdc:src/utils/constants.js) for static data
+- Implement proper key props for mapped elements
+- Use conditional rendering for dynamic content
+- Handle loading and error states
+
+## Event Handling Patterns
+- Use arrow functions for simple handlers
+- Use named functions for complex logic
+- Always prevent default when needed
+- Use proper event parameter destructuring
+
+## State Management
+- Keep state local to components when possible
+- Use descriptive state variable names
+- Initialize state with appropriate default values
+- Use functional updates when state depends on previous state
+
+## Props and Data Flow
+- Use destructuring for props
+- Pass callback functions for parent-child communication
+- Use constants for static data
+- Implement proper prop validation
+
+## Accessibility
+- Use semantic HTML elements
+- Include proper ARIA labels
+- Ensure keyboard navigation works
+- Use proper heading hierarchy
+- Include alt text for images
+
+## Performance
+- Use `useCallback` for expensive functions
+- Use `useMemo` for expensive calculations
+- Implement proper dependency arrays in `useEffect`
+- Avoid creating objects in render methods

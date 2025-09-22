@@ -1,0 +1,53 @@
+---
+globs: *ThreeScene.js,*Three*.js
+---
+
+# Three.js Development Guidelines
+
+## Scene Setup
+- Always create scene, camera, and renderer in `useEffect`
+- Use `PerspectiveCamera` with appropriate FOV and aspect ratio
+- Set up proper lighting (ambient + directional)
+- Use `WebGLRenderer` with antialias and alpha for transparency
+
+## Animation Loop
+- Use `requestAnimationFrame` for smooth animations
+- Store animation ID in ref for cleanup
+- Calculate elapsed time for consistent animation speed
+- Always cancel animation frame in cleanup
+
+## Resource Management
+- Dispose of geometries, materials, and textures
+- Remove event listeners in cleanup
+- Remove DOM elements from container
+- Call `renderer.dispose()` to free WebGL resources
+
+## Responsive Design
+- Handle window resize events
+- Update camera aspect ratio and projection matrix
+- Update renderer size on resize
+- Use container dimensions for proper scaling
+
+## Object Creation Patterns
+- Group related objects using `THREE.Group()`
+- Use descriptive variable names for meshes
+- Apply materials with appropriate colors
+- Position objects relative to their groups
+
+## Performance Optimization
+- Use `MeshStandardMaterial` for realistic lighting
+- Limit the number of objects in scenes
+- Use appropriate geometry complexity
+- Implement frustum culling when possible
+
+## Animation Patterns
+- Use sine/cosine functions for smooth oscillations
+- Apply different animation speeds for variety
+- Use elapsed time for consistent timing
+- Consider easing functions for natural motion
+
+## Error Handling
+- Check if mount ref exists before creating scene
+- Handle WebGL context loss
+- Validate Three.js object creation
+- Provide fallbacks for unsupported features

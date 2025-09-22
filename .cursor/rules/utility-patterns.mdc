@@ -1,0 +1,51 @@
+---
+globs: src/utils/*.js
+---
+
+# Utility Functions and Constants
+
+## Constants File ([src/utils/constants.js](mdc:src/utils/constants.js))
+- Store all application constants in one place
+- Use descriptive constant names in UPPER_CASE
+- Group related constants together
+- Export constants for use across components
+
+## Helper Functions ([src/utils/helpers.js](mdc:src/utils/helpers.js))
+- Create pure functions that don't modify input parameters
+- Use descriptive function names
+- Include JSDoc comments for complex functions
+- Export functions for reuse across components
+
+## Common Utility Patterns
+
+### Navigation Helpers
+- `scrollToSection(sectionId)` - Smooth scroll to page sections
+- `handleExternalLink(url, newTab)` - Handle external link clicks
+
+### Validation Helpers
+- `isValidEmail(email)` - Email format validation
+- `formatPhoneNumber(phone)` - Phone number formatting
+
+### UI Helpers
+- `isMobile()` - Check if device is mobile
+- `getViewportDimensions()` - Get current viewport size
+- `debounce(func, wait)` - Debounce function calls
+
+### Demo/Development Helpers
+- `generateTrackingNumber()` - Generate demo tracking numbers
+- `delay(ms)` - Simulate API delays
+
+## Data Constants
+- `COMPANY_INFO` - Company contact information
+- `SOCIAL_LINKS` - Social media URLs
+- `SERVICES` - Service offerings data
+- `TESTIMONIALS` - Customer testimonials
+- `STATS` - Company statistics
+- `ANIMATION_TYPES` - Three.js animation types
+
+## Usage Guidelines
+- Import only what you need from utility files
+- Use constants instead of hardcoded strings
+- Use helper functions for common operations
+- Keep utility functions pure and testable
+- Document complex utility functions

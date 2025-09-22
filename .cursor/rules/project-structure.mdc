@@ -1,0 +1,44 @@
+---
+alwaysApply: true
+---
+
+# Velocity Freight Logistics - Project Structure Guide
+
+This is a React-based logistics web application with 3D visualizations using Three.js.
+
+## Main Entry Points
+- [src/index.js](mdc:src/index.js) - Application entry point
+- [src/App.js](mdc:src/App.js) - Main application component
+- [public/index.html](mdc:public/index.html) - HTML template
+
+## Component Architecture
+All components are located in [src/components/](mdc:src/components/) and follow a modular structure:
+
+### Core Components
+- [Navbar.js](mdc:src/components/Navbar.js) - Navigation with mobile menu
+- [Hero.js](mdc:src/components/Hero.js) - Landing section with 3D animations
+- [Services.js](mdc:src/components/Services.js) - Service offerings display
+- [TrackingSection.js](mdc:src/components/TrackingSection.js) - Shipment tracking
+- [About.js](mdc:src/components/About.js) - Company information with 3D scene
+- [Testimonials.js](mdc:src/components/Testimonials.js) - Customer reviews
+- [Contact.js](mdc:src/components/Contact.js) - Contact form and info
+- [Footer.js](mdc:src/components/Footer.js) - Footer with links and newsletter
+
+### 3D Components
+- [ThreeScene.js](mdc:src/components/ThreeScene.js) - Reusable Three.js component for 3D animations
+
+### Component Exports
+- [src/components/index.js](mdc:src/components/index.js) - Centralized component exports
+
+## Styling
+- [src/index.css](mdc:src/index.css) - Global styles and Tailwind imports
+- [tailwind.config.js](mdc:tailwind.config.js) - Tailwind configuration with custom animations
+- [postcss.config.js](mdc:postcss.config.js) - PostCSS configuration
+
+## Utilities
+- [src/utils/constants.js](mdc:src/utils/constants.js) - Application constants and configuration
+- [src/utils/helpers.js](mdc:src/utils/helpers.js) - Utility functions
+
+## Configuration
+- [package.json](mdc:package.json) - Dependencies and scripts
+- [.gitignore](mdc:.gitignore) - Git ignore patterns

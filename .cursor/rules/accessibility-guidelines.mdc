@@ -1,0 +1,68 @@
+---
+globs: *.js,*.jsx,*.html
+---
+
+# Accessibility Guidelines
+
+## Semantic HTML
+- Use proper heading hierarchy (h1, h2, h3, etc.)
+- Use semantic elements (nav, main, section, article, footer)
+- Use button elements for interactive actions
+- Use form elements for user input
+- Use list elements for navigation and content lists
+
+## Keyboard Navigation
+- Ensure all interactive elements are keyboard accessible
+- Use proper tab order
+- Implement focus management for modals and menus
+- Use focus-visible for keyboard focus indicators
+- Provide skip links for main content
+
+## ARIA Labels and Roles
+- Use `aria-label` for buttons without visible text
+- Use `aria-labelledby` to associate labels with elements
+- Use `aria-describedby` for additional descriptions
+- Use `role` attributes when semantic HTML isn't sufficient
+- Use `aria-expanded` for collapsible content
+
+## Form Accessibility
+- Associate labels with form inputs using `htmlFor`
+- Use `required` attribute for mandatory fields
+- Provide clear error messages
+- Use `aria-invalid` for invalid form fields
+- Group related form elements with `fieldset` and `legend`
+
+## Color and Contrast
+- Ensure sufficient color contrast (WCAG AA minimum)
+- Don't rely solely on color to convey information
+- Use patterns or icons alongside color
+- Test with color blindness simulators
+- Provide alternative text for images
+
+## Screen Reader Support
+- Use descriptive alt text for images
+- Provide text alternatives for decorative images
+- Use `aria-hidden` for purely decorative elements
+- Ensure content is readable without CSS
+- Test with actual screen readers
+
+## Interactive Elements
+- Use descriptive button text
+- Provide loading states for async operations
+- Use `aria-live` for dynamic content updates
+- Implement proper focus management
+- Provide clear feedback for user actions
+
+## Navigation
+- Use consistent navigation structure
+- Provide breadcrumbs for complex sites
+- Use descriptive link text
+- Implement proper heading structure
+- Provide multiple ways to navigate content
+
+## Testing
+- Test with keyboard-only navigation
+- Test with screen readers
+- Use browser accessibility tools
+- Test with high contrast mode
+- Validate HTML markup

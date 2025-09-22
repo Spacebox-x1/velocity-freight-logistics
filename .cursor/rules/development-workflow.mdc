@@ -1,0 +1,73 @@
+---
+description: Development workflow and best practices
+---
+
+# Development Workflow and Best Practices
+
+## Getting Started
+1. Run `npm install` to install dependencies
+2. Run `npm start` to start development server
+3. Open `http://localhost:3000` in browser
+4. Use `npm run build` for production build
+
+## Code Organization
+- Keep components focused and single-purpose
+- Use descriptive file and function names
+- Follow the established folder structure
+- Import components from [src/components/index.js](mdc:src/components/index.js)
+
+## Development Guidelines
+- Use functional components with hooks
+- Implement proper error handling
+- Use TypeScript-style prop validation
+- Follow React best practices
+- Write clean, readable code
+
+## Styling Approach
+- Use Tailwind CSS utility classes
+- Leverage custom component classes
+- Follow mobile-first responsive design
+- Use custom animations from config
+- Maintain consistent spacing and typography
+
+## Three.js Development
+- Always clean up resources in useEffect
+- Handle window resize events
+- Use refs for Three.js objects
+- Implement proper animation loops
+- Test on different screen sizes
+
+## State Management
+- Keep state local when possible
+- Use useState for simple state
+- Use useEffect for side effects
+- Implement proper cleanup
+- Avoid unnecessary re-renders
+
+## Performance Considerations
+- Use React.memo for expensive components
+- Implement proper dependency arrays
+- Use useCallback for event handlers
+- Optimize Three.js rendering
+- Minimize bundle size
+
+## Testing Strategy
+- Test components in isolation
+- Mock external dependencies
+- Test user interactions
+- Verify responsive behavior
+- Test Three.js scenes
+
+## Deployment
+- Build production bundle with `npm run build`
+- Deploy build folder to static hosting
+- Configure environment variables
+- Set up proper caching headers
+- Monitor performance metrics
+
+## Code Quality
+- Use consistent formatting
+- Write meaningful comments
+- Follow naming conventions
+- Keep functions small and focused
+- Use proper error boundaries
