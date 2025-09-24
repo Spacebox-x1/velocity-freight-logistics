@@ -1,6 +1,9 @@
 -- Velocity Freight Logistics Database Schema
 -- Run this SQL in your Supabase SQL editor
 
+-- Required for gen_random_uuid()
+create extension if not exists pgcrypto;
+
 -- Enable Row Level Security
 ALTER DATABASE postgres SET "app.jwt_secret" TO 'your-jwt-secret';
 
